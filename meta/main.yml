@@ -6,7 +6,7 @@ galaxy_info:
   description: WP-CIL installation for Linux.
   galaxy_tags: []
   license: "license (BSD, MIT)"
-  min_ansible_version: 10.0.1
+  min_ansible_version: 13.4.0
   role_name: wp_cli
   platforms:
     - name: EL
